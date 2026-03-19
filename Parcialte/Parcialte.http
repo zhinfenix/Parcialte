@@ -1,0 +1,6 @@
+@Parcialte_HostAddress = http://localhost:5029
+
+GET {{Parcialte_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
